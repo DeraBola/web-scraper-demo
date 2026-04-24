@@ -8,7 +8,7 @@ export async function GET() {
 
   try {
     const url =
-      "https://books.toscrape.com/catalogue/category/books/philosophy_7/index.html";
+      "https://books.toscrape.com/catalogue/category/books/science_22/index.html";
     const { data } = await axios.get(url);
     const $ = cheerio.load(data);
 

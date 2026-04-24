@@ -12,7 +12,7 @@ export async function GET() {
     });
     
     const page = await browser.newPage();
-    await page.goto('https://books.toscrape.com/catalogue/category/books/science_22/index.html', {
+    await page.goto('https://books.toscrape.com/catalogue/category/books/philosophy_7/index.html', {
       waitUntil: 'networkidle2'
     });
     
